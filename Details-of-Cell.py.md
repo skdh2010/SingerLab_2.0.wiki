@@ -9,7 +9,7 @@ My code includes the module called Playground. Here is the main idea. Most likel
 
 ## 2.Functions
 
-###. 1.initialization.
+### 1.initialization.
   First, this is the header of intialization: __init__(self, cellAddress , keywordForCell = None, NCBEboolean = [True, True, True, True], makeitEmpty = False). Wow. This is a lot.
 
 
@@ -31,7 +31,7 @@ As you can see there are extra parameters that I did not talk about. Most of the
 `AIIs = Cells(None, None, [True, True, True, True], True)` Sometimes, you want to build your own cell and therefore make the cell empty and this is the code for it. This will give you a completely blank cell, so you can change the attributes later.  
 
 
-### Attributes.
+### 2.Attributes
 Attributes are the properties of the cell that you can directly access to!
 For the demonstration purpose, lets suppose the xml file below is the input for the code.
 ~~~~
