@@ -87,3 +87,23 @@ Again, you can easily access this attribute by `AIIs.Edges`. This will yield in 
 * Comments
 
 This will yield in the format of { cell_name: [ [  z y x ID cell_name comment  ] ] }. For example, `AIIs.Comments` will yield `{ “AII” : [ [ 132 , 132 , 260 , 1 , “AII” , ex1 ] , [ 264 , 264 , 520 , 2 , “AII”, ex2 ] }`
+
+
+* Branches
+This will yield in the format of { cell_name: [ [  z y x ID cell_name branchpoint  ] ] }. For example, `AIIs.Branches` will yield `{}`, since there is no branch in the XML file.
+
+
+* Names
+This will extract all the names of the cell. This will yield in the format of [ cell_name ]. For example, `AIIs.Names` will yield `[ “AII” ]`.
+
+
+* Scale
+This will extract the scale factor that was used to scale the nodes and comments. This will yield in the format of [z_scale y_scale x_scale ]. For example, `AIIs.scale` will yield `[26 , 13.2 , 13.2]`.
+
+
+**% extra**
+
+Beyond that we have attributes called Parameter, which stores the information of the exact Parameter of XML in format of LXML structure.
+
+
+
