@@ -33,6 +33,34 @@ As you can see there are extra parameters that I did not talk about. Most of the
 
 ### Attributes.
 Attributes are the properties of the cell that you can directly access to!
+For the demonstration purpose, lets suppose the xml file below is the input for the code.
+~~~~
+# AII.xml
+<?xml version='1.0' encoding='UTF-8'?>
+<things>
+	<parameters>    
+        <scale x="13.2" y="13.2" z="26"/>
+    </parameters>
+    <thing colora="1." colorb="-1." colorg="-1." colorr="-1." comment="AII" id="1">
+    	<nodes>
+    		<node id="1" inMag="1" inVP="1" radius="10" time="0" x="10" y="10" z="10"/>
+    		<node id="2" inMag="1" inVP="1" radius="10" time="0" x="20" y="20" z="20"/>
+    		<node id="3" inMag="1" inVP="1" radius="10" time="0" x="30" y="30" z="30"/>
+    	</nodes>
+    	<edges>
+    		<edge source="1" target="2"/>
+    		<edge source="2" target="3"/>
+    	</edges>
+    </thing>
+    <comments>
+    	<comment content="ex1" node="1"/>
+    	<comment content="ex2" node="2"/>    
+    </comments>
+    <branchpoints/>
+</things>
+
+~~~~
+
 
 For example, you can look into the Nodes of the cell by 
 ~~~~
