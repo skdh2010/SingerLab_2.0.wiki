@@ -20,7 +20,7 @@ For the most usage, this will satisfy:
 
 `AIIs = Cells(“C:\Singers\AIIs.xml”)` This code is saving all the necessary informations in the object AIIs! You now just need to manipulate the object AIIs to get some good analytic data. 
 
-%extra
+**%extra**
 
 As you can see there are extra parameters that I did not talk about. Most of them are pre-determined so you do not need to do anything about it, but here are the options you have.
 
