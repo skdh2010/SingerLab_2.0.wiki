@@ -11,3 +11,7 @@ You will need **Anaconda 2.7.*** and are required to install shapely from https:
 
 Also, you can install Shapely directly to Anaconda by the command `conda install -c scitools shapley=1.5.13`
 
+2. Modules Outline.
+
+Go to [Module Outline]
+
