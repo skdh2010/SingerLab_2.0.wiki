@@ -21,3 +21,5 @@ You do not need to worry about changing them.
 
 Modules such as **Cell.py** and **CellComparor.py** have the main functionalities that you play with. They use the modlues described above and offer you easy coding! 
 
+Here are detail descriptions of Cell.py  [About Cell.py](https://github.com/skdh2010/SingerLab_2.0/wiki/Details-of-Cell.py)
+
