@@ -11,4 +11,3 @@ My code includes the module called Playground. Here is the main idea. Most likel
 
 ###. 1.initialization.
   First, this is the header of intialization: __init__(self, cellAddress , keywordForCell = None, NCBEboolean = [True, True, True, True], makeitEmpty = False). Wow. This is a lot.
-
