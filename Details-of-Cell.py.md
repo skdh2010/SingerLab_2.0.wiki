@@ -36,5 +36,5 @@ Attributes are the properties of the cell that you can directly access to!
 
 For example, you can look into the Nodes of the cell by 
 
-`AIIs = Cells(“C:\Singers\AIIs.xml”)
+`AIIs = Cells(“C:\Singers\AIIs.xml”);
     print AIIs.Cells`
