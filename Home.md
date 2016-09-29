@@ -15,6 +15,19 @@ Also, you can install Shapely directly to Anaconda by the command `conda install
 
 Go to [Module Outline](https://github.com/skdh2010/SingerLab_2.0/wiki/Module-Outline)
 
-## 3.How to use my file
+## 3.How to use my codes
 
 First, you will need to download Github Desktop from https://desktop.github.com/ .
+
+In order to copy my file, open **git shell**, which should be installed with GUI version, and type commend:
+
+~~~~
+git clone https://github.com/skdh2010/SingerLab_2.0.git
+~~~~
+
+
+In order to fetch the new work done by me, 
+
+~~~~
+git fetch https://github.com/skdh2010/SingerLab_2.0.git
+~~~~
