@@ -74,9 +74,16 @@ There are total 9 atrributes and here is the list of them.
 
 This stores the information of Nodes in each Cell in the format of {cell_name: [ [z,y,x,id, CellName]  ]}
 
-For example, `AIIs.Nodes` will yield `{"AII" : [ [ 132 , 132 , 260 , 1 , “AII” ] , [ 264 , 264 , 520 , 2 , “AII”  ]  ]}`
+For example, `AIIs.Nodes` will yield `{"AII" : [ [ 132 , 132 , 260 , 1 , “AII” ] , [ 264 , 264 , 520 , 2 , “AII”  ] , [396 , 396 , 780 , 3 , "AII"] ]}`
 
 Note that every coordinate is scaled already.
 
 
 * Edges
+
+Again, you can easily access this attribute by `AIIs.Edges`. This will yield in the format of { cell_name : [ [ target_ID , source_ID ] } }. For example `AIIs.Edges` will yield `{“AII” :  [ [ 2 , 1 ] , [ 3 , 1 ] ] }`.
+
+
+* Comments
+
+This will yield in the format of { cell_name: [ [  z y x ID cell_name comment  ] ] }. For example, `AIIs.Comments` will yield `{ “AII” : [ [ 132 , 132 , 260 , 1 , “AII” , ex1 ] , [ 264 , 264 , 520 , 2 , “AII”, ex2 ] }`
