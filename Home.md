@@ -5,7 +5,7 @@ This document is created by me, Nao Rho, and is designed to help students and fa
 
 My code is primarily designed to parse the tree structures of retinal cells to get analytic data.
 
-# 1.Requirements.
+## 1.Requirements.
 
 You will need **Anaconda 2.7.*** and are required to install shapely from https://pypi.python.org/pypi/Shapely .
 
