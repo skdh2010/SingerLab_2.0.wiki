@@ -25,9 +25,9 @@ In order to copy my file, open **git shell**, which should be installed with GUI
 git clone https://github.com/skdh2010/SingerLab_2.0.git
 ~~~~
 
-
-In order to fetch the new work done by me, 
+If you want to get an updated version of my program, 
 
 ~~~~
-git fetch https://github.com/skdh2010/SingerLab_2.0.git
+rm -r -f SingerLab_2.0
+git clone https://github.com/skdh2010/SingerLab_2.0.git
 ~~~~
