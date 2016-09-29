@@ -13,5 +13,5 @@ Also, you can install Shapely directly to Anaconda by the command `conda install
 
 2. Modules Outline.
 
-Go to [Module Outline]
+Go to [Module Outline](https://github.com/skdh2010/SingerLab_2.0/wiki/Module-Outline)
 
