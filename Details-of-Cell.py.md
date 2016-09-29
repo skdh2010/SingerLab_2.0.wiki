@@ -70,7 +70,7 @@ print AIIs.Nodes
 
 There are total 9 atrributes and here is the list of them.
  
-1. Nodes
+* Nodes
 
 This stores the information of Nodes in each Cell in the format of {cell_name: [ [z,y,x,id, CellName]  ]}
 
@@ -79,4 +79,4 @@ For example, `AIIs.Nodes` will yield `[ [ 132 , 132 , 260 , 1 , “AII” ] , [ 
 Note that every coordinate is scaled already.
 
 
-2. Edges
+* Edges
