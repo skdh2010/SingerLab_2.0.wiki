@@ -152,4 +152,22 @@ print AIIs.allEdgeNodesExtract(3)
 
 will yield `[ [ 132 , 132 , 260 , 1 , “AII” ] , [ 264 , 264 , 520 , 2 , “AII”  ] ]`
 
+* commentWithKeywordExtract(self, *args):
+This will yield every commented node with comment matching with *args in list node aka [[z y x id cell_name]]. 
+For example, 
+~~~~
+AIIs = Cells(“C:\Singers\AIIs.xml”) 
+print AIIs.commentWithKeyWordExtract("ex")
+print AIIs.commentWithKeyWordExtract("ex1")
+print AIIs.commentWithKeyWordExtract("ex1")
+print AIIs.commentWithKeyWordExtract("ex1", "ex2")
+~~~~
+
+each will yield
+~~~~
+[ [ 132 , 132 , 260 , 1 , “AII” ] , [ 264 , 264 , 520 , 2 , “AII”  ] ]
+[ [ 132 , 132 , 260 , 1 , “AII” ] ]
+[ [ 264 , 264 , 520 , 2 , “AII”  ] ]
+[ [ 132 , 132 , 260 , 1 , “AII” ] , [ 264 , 264 , 520 , 2 , “AII”  ] ]
+~~~~
 
