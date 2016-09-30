@@ -139,3 +139,17 @@ print AIIs.allEdgesExtract()
 ~~~~
 will yield `[ [ 2 , 1 ] , [ 3 , 1 ] ]`.
 
+
+* allEdgeNodesExtract(self, sortIndex)
+
+This function returns all the source of edges in node list form aka [[z y x id cell_name]]. Also, you are required to plug in sort index. If you do not know what sortIndex is, look up allNodesExtract .
+
+For example,
+~~~~
+AIIs = Cells(“C:\Singers\AIIs.xml”) 
+print AIIs.allEdgeNodesExtract(3)
+~~~~
+
+will yield `[ [ 132 , 132 , 260 , 1 , “AII” ] , [ 264 , 264 , 520 , 2 , “AII”  ] ]`
+
+
