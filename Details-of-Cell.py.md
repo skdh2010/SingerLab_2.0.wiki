@@ -114,9 +114,16 @@ Beyond that we have attributes called Parameter, which stores the information of
 Sometimes, you will need some modified version of the attributes. This functions will offer some of the functionalities that you may need.
 First of all, these are the functions that will spew out all the elements in [ element ] format.
 
-allNodesExtract(self, sortIndex = 2)
+* allNodesExtract(self, sortIndex = 2)
 
 This one returns all the nodes in the cell in a list. The sortindex is defaulted to 2, meaning it will sort by x. Since all the nodes are formatted [z y x id cellname], if you want to sort it by ID, you just have to plug in 3 (List starts from 0).
 
 For example
+~~~~
+AIIs = Cells(“C:\Singers\AIIs.xml”) 
+print AIIs.allNodesExtract()
+print AIIs.allNodesExtract(3)
+~~~~
+
+will yield `[ [ 132 , 132 , 260 , 1 , “AII” ] , [ 264 , 264 , 520 , 2 , “AII”  ] , [396 , 396 , 780 , 3 , "AII"]` and `[ [ 132 , 132 , 260 , 1 , “AII” ] , [ 264 , 264 , 520 , 2 , “AII”  ] , [396 , 396 , 780 , 3 , "AII"]` ( IDs are sorted in increasing order).
 
