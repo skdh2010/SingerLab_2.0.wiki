@@ -129,7 +129,7 @@ will yield `[ [ 132 , 132 , 260 , 1 , “AII” ] , [ 264 , 264 , 520 , 2 , “A
 
  `[ [ 132 , 132 , 260 , 1 , “AII” ] , [ 264 , 264 , 520 , 2 , “AII”  ] , [396 , 396 , 780 , 3 , "AII"]` ( IDs are sorted in increasing order).
 
-*allEdgeExtract(self)
+* allEdgeExtract(self)
 
 This function returns all the edges in the cell in a list. For example, 
 
