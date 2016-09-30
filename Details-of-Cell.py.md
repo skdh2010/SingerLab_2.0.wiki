@@ -109,4 +109,14 @@ This will extract the scale factor that was used to scale the nodes and comments
 Beyond that we have attributes called Parameter, which stores the information of the exact Parameter of XML in format of LXML structure.
 
 
+### Raw Data Extraction
+
+Sometimes, you will need some modified version of the attributes. This functions will offer some of the functionalities that you may need.
+First of all, these are the functions that will spew out all the elements in [ element ] format.
+
+allNodesExtract(self, sortIndex = 2)
+
+This one returns all the nodes in the cell in a list. The sortindex is defaulted to 2, meaning it will sort by x. Since all the nodes are formatted [z y x id cellname], if you want to sort it by ID, you just have to plug in 3 (List starts from 0).
+
+For example
 
