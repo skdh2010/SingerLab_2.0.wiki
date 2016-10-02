@@ -115,7 +115,7 @@ Sometimes, you will need some modified version of the attributes. This functions
 
 First of all, these are the functions that will spew out all the elements in [ element ] format.
 
-**Flatify!**
+**Flatifier**
 
 * allNodesExtract(self, sortIndex = 2)
 
@@ -166,7 +166,7 @@ will yield `[]`, since there is no branch in the example  :/ .
 
 Second, these are the functions that gives you modified versions of raw data.
 
-**Modify**
+**Data Exracter**
 
 
 * allEdgeNodesExtract(self, sortIndex)
