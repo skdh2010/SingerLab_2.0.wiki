@@ -112,7 +112,10 @@ Beyond that we have attributes called Parameter, which stores the information of
 ### Raw Data Extraction
 
 Sometimes, you will need some modified version of the attributes. This functions will offer some of the functionalities that you may need.
+
 First of all, these are the functions that will spew out all the elements in [ element ] format.
+
+**Flatify!**
 
 * allNodesExtract(self, sortIndex = 2)
 
@@ -138,6 +141,19 @@ AIIs = Cells(“C:\Singers\AIIs.xml”)
 print AIIs.allEdgesExtract()
 ~~~~
 will yield `[ [ 2 , 1 ] , [ 3 , 1 ] ]`.
+
+* allCommentExtracted(self)
+
+This function returns all the Comments in the cell in a list. For example, 
+
+~~~~
+AIIs = Cells(“C:\Singers\AIIs.xml”) 
+print AIIs.allCommentExtracted()
+~~~~
+will yield `[ [ 132 , 132 , 260 , 1 , “AII”, "ex1" ] , [ 264 , 264 , 520 , 2 , “AII”, "ex2"  ] ]`.
+
+
+
 
 
 * allEdgeNodesExtract(self, sortIndex)
@@ -166,10 +182,10 @@ print AIIs.commentWithKeyWordExtract("ex1", "ex2")
 
 each will yield
 ~~~~
-[ [ 132 , 132 , 260 , 1 , “AII” ] , [ 264 , 264 , 520 , 2 , “AII”  ] ]
-[ [ 132 , 132 , 260 , 1 , “AII” ] ]
-[ [ 264 , 264 , 520 , 2 , “AII”  ] ]
-[ [ 132 , 132 , 260 , 1 , “AII” ] , [ 264 , 264 , 520 , 2 , “AII”  ] ]
+[ [ 132 , 132 , 260 , 1 , “AII”, "ex1" ] , [ 264 , 264 , 520 , 2 , “AII”, "ex2"  ] ]
+[ [ 132 , 132 , 260 , 1 , “AII”, "ex1" ] ]
+[ [ 264 , 264 , 520 , 2 , “AII”, "ex2"  ] ]
+[ [ 132 , 132 , 260 , 1 , “AII”, "ex1" ] , [ 264 , 264 , 520 , 2 , “AII”, "ex2"  ] ]
 ~~~~
 If you put no argument, this will yield empty list!
 
@@ -190,9 +206,9 @@ print AIIs.commentWithKeyWordExtract(["ex1", "ex2"])
 
 each will yield
 ~~~~
-{ AII : [ [ 132 , 132 , 260 , 1 , “AII” ] , [ 264 , 264 , 520 , 2 , “AII”  ] ] }
-{ AII : [ [ 132 , 132 , 260 , 1 , “AII” ] ] }
-{ AII : [ [ 132 , 132 , 260 , 1 , “AII” ] , [ 264 , 264 , 520 , 2 , “AII”  ] ] }
+{ AII : [ [ 132 , 132 , 260 , 1 , “AII”, "ex1" ] , [ 264 , 264 , 520 , 2 , “AII”, "ex2"  ] ] }
+{ AII : [ [ 132 , 132 , 260 , 1 , “AII”, "ex1" ] ] }
+{ AII : [ [ 132 , 132 , 260 , 1 , “AII”, "ex1" ] , [ 264 , 264 , 520 , 2 , “AII”, "ex2"  ] ] }
 ~~~~
 
 
