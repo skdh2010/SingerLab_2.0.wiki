@@ -165,6 +165,7 @@ will yield `[]`, since there is no branch in the example  :/ .
 
 
 Second, these are the functions that gives you modified versions of raw data.
+
 **Modify**
 
 
@@ -224,6 +225,21 @@ each will yield
 ~~~~
 
 Third, these functions will convert the cell itself into other objects or print outputs!
+
 **Printer**
 
+* toXML(self, filename)
+This will print out XML file of the current cell object at filename.
+
+for example, 
+~~~~
+AIIs = Cells(“C:\Singers\AIIs.xml”) 
+AIIs.toXML("where.xml")
+AIIs.toXML("c:/Linux/newAII.xml")
+~~~~
+
+This code will print out XML file where.xml at the location where the source is saved and newAII.xml at c:/Linux. The point is you may want to put some designated address before name!
+
+
+*toVTK(self, commentonlyToo = True, keyForComment = None)
 
