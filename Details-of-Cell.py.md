@@ -153,7 +153,19 @@ print AIIs.allCommentExtracted()
 will yield `[ [ 132 , 132 , 260 , 1 , “AII”, "ex1" ] , [ 264 , 264 , 520 , 2 , “AII”, "ex2"  ] ]`.
 
 
+* allBranchExtracted(self)
 
+This function returns all the Comments in the cell in a list. For example, 
+
+~~~~
+AIIs = Cells(“C:\Singers\AIIs.xml”) 
+print AIIs.allBranchExtracted()
+~~~~
+will yield `[]`, since there is no branch in the example  :/ .
+
+
+Second, these are the functions that gives you modified versions of raw data.
+**Modify**
 
 
 * allEdgeNodesExtract(self, sortIndex)
@@ -210,5 +222,8 @@ each will yield
 { AII : [ [ 132 , 132 , 260 , 1 , “AII”, "ex1" ] ] }
 { AII : [ [ 132 , 132 , 260 , 1 , “AII”, "ex1" ] , [ 264 , 264 , 520 , 2 , “AII”, "ex2"  ] ] }
 ~~~~
+
+Third, these functions will convert the cell itself into other objects or print outputs!
+**Printer**
 
 
