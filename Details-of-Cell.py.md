@@ -281,6 +281,19 @@ fourth, these functions will give you analytic data of the raw data!
 
 You do not know what a convex hull is? Go to [here](https://en.wikipedia.org/wiki/Convex_hull).
 
+This function gives you vertices of the 2-D convex hull (y-z view) in format of {cell_name: convex_hull object}. You can look up about convex_hull in this [link](http://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.ConvexHull.html). 
+
+Nodes option gives you whether you want to find the convex hull of Nodes or Comments. Also, keyword choice gives you option of which commented nodes you want to find the convex hull of. printCSV option gives you whether to save CSV files of convex hull in saveLocation. If saveLocation is not given, it may throw errors.
+
+~~~~
+AIIs = Cells(“C:\Singers\AIIs.xml”) 
+AIIs.toConvexHull() # {AII: convexHullObject_of_Nodes}
+AIIs.toConvexHull( False, "ex1") # {AII: convexHullObject_of_comments_with_keyword-'ex1'}
+AIIs.toConvexHull( False, ["ex1"] , True, "c:/Linux") # Will save the csv file AII_["ex1"].csv at c:/Linux
+~~~~
+
+
+
 
 
 
