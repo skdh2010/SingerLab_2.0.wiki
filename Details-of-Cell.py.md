@@ -255,11 +255,10 @@ Also, you can choose whether you want to print out a set of comment in VTK form 
 ~~~~
 AIIs = Cells(“C:\Singers\AIIs.xml”) 
 AIIs.toVTK("c:/Linux")
-AIIs.toVTK("c:/Linux", False, "ex1")
 AIIs.toVTK("c:/Linux", True, ["ex2"])
 ~~~~
 
-This will generate AII.vtk, AII_ex1.vtk, AII_["ex2"].vtk in c:/Linux.
+This will generate AII.vtk, AII_["ex2"].vtk in c:/Linux.
 
 
 * toManyCells(self, NCBEboolean = [True, True, True, True])
@@ -276,6 +275,16 @@ Now, k[AIIa] is an individual cell!
 fourth, these functions will give you analytic data of the raw data! 
 
 **Analyzer**
+
+
+* toConvexHull(self, Nodes = True, keyword = None, printCSV = False, saveLocation = None)
+
+You do not know what a convex hull is? Go to [here](https://en.wikipedia.org/wiki/Convex_hull).
+
+
+
+
+
 
 
 
