@@ -177,19 +177,22 @@ If you put no argument, this will yield empty list!
 * commentWithKeywordExtractDict(self, key1)
 
 This function will yield comments that include key1 in form of `{ cellname: [  [z y x id cellname comment  ] ] }`.
+Also, key1 can be either a list of keywords or just a single keyword! 
+
 For example, 
 
 ~~~~
 AIIs = Cells(“C:\Singers\AIIs.xml”) 
 print AIIs.commentWithKeyWordExtract("ex")
 print AIIs.commentWithKeyWordExtract("ex1")
+print AIIs.commentWithKeyWordExtract(["ex1", "ex2"])
 ~~~~
 
 each will yield
 ~~~~
 { AII : [ [ 132 , 132 , 260 , 1 , “AII” ] , [ 264 , 264 , 520 , 2 , “AII”  ] ] }
 { AII : [ [ 132 , 132 , 260 , 1 , “AII” ] ] }
-
+{ AII : [ [ 132 , 132 , 260 , 1 , “AII” ] , [ 264 , 264 , 520 , 2 , “AII”  ] ] }
 ~~~~
 
 
