@@ -224,9 +224,12 @@ each will yield
 { AII : [ [ 132 , 132 , 260 , 1 , “AII”, "ex1" ] , [ 264 , 264 , 520 , 2 , “AII”, "ex2"  ] ] }
 ~~~~
 
+
+
 Third, these functions will convert the cell itself into other objects or print outputs!
 
 **Printer**
+
 
 * toXML(self, filename)
 This will print out XML file of the current cell object at filename.
@@ -241,5 +244,20 @@ AIIs.toXML("c:/Linux/newAII.xml")
 This code will print out XML file where.xml at the location where the source is saved and newAII.xml at c:/Linux. The point is you may want to put some designated address before name!
 
 
-*toVTK(self, commentonlyToo = True, keyForComment = None)
+*toVTK(self, fileLoc,  commentonlyToo = True, keyForComment = None, Commentcolor = "0.00000")
+This will print out VTK file of the current cell object at the fileLoc (You must provide one for now). This will spew out all the cell in the cells object! For example, if you have 30 AIIs cells in one cell object, executing this function will create 30 vtk files at fileLoc.
+
+Also, you can choose whether you want to print out a set of comment in VTK form by setting commentonlyToo = False. Then you can choose which comment you want by setting keyForComment. This can be either a string or a list of strings. Commentcolor option gives you what color the vtk should be on paraview. It should be in format of 0. followed by 6 digits. Here is the example of the code.
+
+
+~~~~
+AIIs = Cells(“C:\Singers\AIIs.xml”) 
+AIIs.toVTK("c:/Linux")
+AIIs.toVTK("c:/Linux", False, "ex1")
+AIIs.toVTK("c:/Linux", True, ["ex2"])
+~~~~
+
+This will generate AII.vtk, AII_ex1.vtk, AII_["ex2"].vtk in c:/Linux.
+
+
 
