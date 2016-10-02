@@ -262,4 +262,20 @@ AIIs.toVTK("c:/Linux", True, ["ex2"])
 This will generate AII.vtk, AII_ex1.vtk, AII_["ex2"].vtk in c:/Linux.
 
 
+* toManyCells(self, NCBEboolean = [True, True, True, True])
+
+Sometimes, you want to play with each individual cell. This function will turn a big cell into a Cells object with only 1 cell. For example, if cell1 has info about AIIa and AIIb, `k = cell1.toManyCells()` will result in 
+~~~~
+k = {AIIa: Cells_object(AIIa), AIIb: Cells_object(AIIb)}
+~~~~
+
+Now, k[AIIa] is an individual cell! 
+
+
+
+fourth, these functions will give you analytic data of the raw data! 
+
+**Analyzer**
+
+
 
