@@ -293,7 +293,7 @@ AIIs.toConvexHull( False, ["ex1"] , True, "c:/Linux") # Will save the csv file A
 ~~~~
 
 
-toPolygon(self, Nodes = True, keyword = None)
+* toPolygon(self, Nodes = True, keyword = None)
 
 This function gives you 2-D convex hull (y-z view) in format of {cell_name: Polygon object}. You can look up about Polygon in this [link](http://toblerity.org/shapely/manual.html). 
 
@@ -303,14 +303,21 @@ Nodes option gives you whether you want to find the convex hull of Nodes or Comm
 AIIs = Cells(“C:\Singers\AIIs.xml”) 
 AIIs.toConvexHull() # {AII: PolygonObject_of_Nodes}
 AIIs.toConvexHull( False, "ex1") # {AII: PolygonObject_of_comments_with_keyword-'ex1'}
-
 ~~~~
 
 
-toAreagon(self, Nodes = True, keyword = None)
+* toAreagon(self, Nodes = True, keyword = None)
 
 This function gives you area of 2-D convex hull (y-z view) in format of {cell_name: area}. 
 
 Nodes option gives you whether you want to find the convex hull of Nodes or Comments. Also, keyword choice gives you option of which commented nodes you want to find the convex hull of. This function utilizes comentwithKeywordExtractDict, so it takes either a string or a list of strings!
+
+
+
+In order to use the functionalities more effectively, changing the cell's data is necessary.
+
+**Modifier**
+
+* changeCoordinate(self, coordinateCoefficient):
 
 
