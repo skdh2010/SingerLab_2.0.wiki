@@ -316,12 +316,19 @@ Nodes option gives you whether you want to find the convex hull of Nodes or Comm
 The example AII.xml is faulty to run this code. 
 ~~~~
 
+
+
+
 In order to use the functionalities more effectively, changing the cell's data is necessary.
 
 **Modifier**
 
+
 * changeCoordinate(self, coordinateCoefficient):
 
-coordinateCoefficient takes the form of [zCoc, yCor, xCor]. 
+coordinateCoefficient takes the form of [zCoc, yCor, xCor]. This essentially rotates the entire coordinate of the objects from z axis [1, 0, 0] to [ zCor, yCor, xCor]. For example, `changeCoordinate([0, 1, 0])` rotates the cells so that y and z axis are flipped. NOTE, every property is unchanged! it is just a simple rotation. 
+
+
+* normalizeX(self, botPlaneCell, topPlaneCell, zeroToOne)
 
 
