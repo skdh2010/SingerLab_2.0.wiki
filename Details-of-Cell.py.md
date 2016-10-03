@@ -283,7 +283,7 @@ You do not know what a convex hull is? Go to [here](https://en.wikipedia.org/wik
 
 This function gives you vertices of the 2-D convex hull (y-z view) in format of {cell_name: convex_hull object}. You can look up about convex_hull in this [link](http://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.ConvexHull.html). 
 
-Nodes option gives you whether you want to find the convex hull of Nodes or Comments. Also, keyword choice gives you option of which commented nodes you want to find the convex hull of. printCSV option gives you whether to save CSV files of convex hull in saveLocation. If saveLocation is not given, it may throw errors.
+Nodes option gives you whether you want to find the convex hull of Nodes or Comments. Also, keyword choice gives you option of which commented nodes you want to find the convex hull of. This function utilizes comentwithKeywordExtractDict, so it takes either a string or a list of strings! printCSV option gives you whether to save CSV files of convex hull in saveLocation. If saveLocation is not given, it may throw errors.
 
 ~~~~
 AIIs = Cells(“C:\Singers\AIIs.xml”) 
@@ -293,11 +293,24 @@ AIIs.toConvexHull( False, ["ex1"] , True, "c:/Linux") # Will save the csv file A
 ~~~~
 
 
+toPolygon(self, Nodes = True, keyword = None)
+
+This function gives you 2-D convex hull (y-z view) in format of {cell_name: Polygon object}. You can look up about Polygon in this [link](http://toblerity.org/shapely/manual.html). 
+
+Nodes option gives you whether you want to find the convex hull of Nodes or Comments. Also, keyword choice gives you option of which commented nodes you want to find the convex hull of. This function utilizes comentwithKeywordExtractDict, so it takes either a string or a list of strings! The advantage of using this function over toConvexHull is that Polygon object enables you to do more complex geometrical computation. This is clearly demonstrated in toArea function below. 
+
+~~~~
+AIIs = Cells(“C:\Singers\AIIs.xml”) 
+AIIs.toConvexHull() # {AII: PolygonObject_of_Nodes}
+AIIs.toConvexHull( False, "ex1") # {AII: PolygonObject_of_comments_with_keyword-'ex1'}
+
+~~~~
 
 
+toAreagon(self, Nodes = True, keyword = None)
 
+This function gives you area of 2-D convex hull (y-z view) in format of {cell_name: area}. 
 
-
-
+Nodes option gives you whether you want to find the convex hull of Nodes or Comments. Also, keyword choice gives you option of which commented nodes you want to find the convex hull of. This function utilizes comentwithKeywordExtractDict, so it takes either a string or a list of strings!
 
 
