@@ -312,12 +312,16 @@ This function gives you area of 2-D convex hull (y-z view) in format of {cell_na
 
 Nodes option gives you whether you want to find the convex hull of Nodes or Comments. Also, keyword choice gives you option of which commented nodes you want to find the convex hull of. This function utilizes comentwithKeywordExtractDict, so it takes either a string or a list of strings!
 
-
+~~~~
+The example AII.xml is faulty to run this code. 
+~~~~
 
 In order to use the functionalities more effectively, changing the cell's data is necessary.
 
 **Modifier**
 
 * changeCoordinate(self, coordinateCoefficient):
+
+coordinateCoefficient takes the form of [zCoc, yCor, xCor]. 
 
 
